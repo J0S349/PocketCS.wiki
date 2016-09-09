@@ -7,7 +7,7 @@ Portable way to review important data structures, algorithms, and Software Desig
 ####* Users would be able to view information about Algorithms and Data Structures
    * Different Categories - Algorithms will be categorized by type such as sorting, graph, strings and data search.
    * Each algorithm/data structure will have a screen containing a description, run-time, pseudocode, an image and a link to an informational video.
-###* User can search for algorithms they are looking for that they either added or were pre-installed
+####* User can search for algorithms they are looking for that they either added or were pre-installed
    * Users would be able to search for algorithm or data structures based on their option.
 ###* User can Add, Edit, and Remove algorithms and data structures they want
    * If they add a new data structure/algorithm, then the information that they put will be saved into the database stored in Amazon
