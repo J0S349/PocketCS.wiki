@@ -5,6 +5,6 @@ Portable way to review important data structures, algorithms, and Software Desig
 
 ## User Experience
 * Users would be able to view information about Algorithms and Data Structures
-* * Different Categories - Algorithms will be categorized by type such as sorting, graph, strings and data search.
+   * Different Categories - Algorithms will be categorized by type such as sorting, graph, strings and data search.
 
 
