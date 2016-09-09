@@ -4,7 +4,7 @@
 Portable way to review important data structures, algorithms, and Software Design Patters for Computer Science. Goal is to produce an easy to use yet scalable android application that would be available at the app store. 
 
 ## User Experience
-###* Users would be able to view information about Algorithms and Data Structures
+####* Users would be able to view information about Algorithms and Data Structures
    * Different Categories - Algorithms will be categorized by type such as sorting, graph, strings and data search.
    * Each algorithm/data structure will have a screen containing a description, run-time, pseudocode, an image and a link to an informational video.
 * User can search for algorithms they are looking for that they either added or were pre-installed
