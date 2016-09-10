@@ -16,4 +16,34 @@ Portable way to review important data structures, algorithms, and Software Desig
    * The community will also be able to “Like or Unlike” when someone post a data structure or algorithm. The more likes it given, the more likely it would be downloaded by other users. Also, if the number of dislikes reaches a certain percentage (e.g. > 50%), then we will will automatically remove it
       * We can also add the feature that would allow people to comment on a post and give their feedback on what somethings could be changed. (similar to how Stack is)
 
+## Quizzes
+* Another add on to the app would be the ability to test your understanding of either algorithms or data structures by taking a quiz
+* There would be some preloaded quizzes, the community will also be able to create quizzes themselves for either specific data structures/algorithms or broad questions to test your understanding of different algorithms. 
+
+## Tools and Technologies
+* AWS Dynamo Database
+* Java
+  * Application logic will be implemented in Java for the mobile device.
+* Android Studio
+  * IDE will be used for mobile development and testing.
+* Google and Facebook API
+  * Both APIs will be utilized to authenticate user login.
+* JUnit testing
+* Phabricator
+* Trello
+
+## Midpoint Milestone Goals **(10/27/2016)**
+1. Dynamo database schema will be complete and implemented in the AWS. Both the algorithms and data structure tables will be populated with 10 different algorithm and data structures.
+2. User interface of the android application is complete.
+  * User will be able to login into the application with either Google account or Facebook account
+  * User will be able to search for a specific data structure or algorithm via a search bar
+  * User will be able to view a description, runtime, image, pseudocode and an informational link for a video on the topic.
+
+**If running behind of schedule:**
+
+**If running ahead of schedule:**
+
+## Final Goals _(12/01/2016_
+1. Incorporate quizzes to test knowledge of data structures and algorithms. Each quiz will be respective to each topic.
+2. Implement community aspect feature where the user can add, edit, and remove algorithms and data structures while also ranking them with a like-dislike ranking system.
 
