@@ -16,9 +16,9 @@ Portable way to review important data structures, algorithms, and Software Desig
    * The community will also be able to “Like or Unlike” when someone post a data structure or algorithm. The more likes it given, the more likely it would be downloaded by other users. Also, if the number of dislikes reaches a certain percentage (e.g. > 50%), then we will will automatically remove it
       * We can also add the feature that would allow people to comment on a post and give their feedback on what somethings could be changed. (similar to how Stack is)
 
-## Quizzes
-* Another add on to the app would be the ability to test your understanding of either algorithms or data structures by taking a quiz
-* There would be some preloaded quizzes, the community will also be able to create quizzes themselves for either specific data structures/algorithms or broad questions to test your understanding of different algorithms. 
+* **Quizzes**
+  * Another add on to the app would be the ability to test your understanding of either algorithms or data structures by taking a quiz
+  * There would be some preloaded quizzes, the community will also be able to create quizzes themselves for either specific data structures/algorithms or broad questions to test your understanding of different algorithms. 
 
 ## Tools and Technologies
 * AWS Dynamo Database
