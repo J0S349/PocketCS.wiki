@@ -32,11 +32,11 @@ Portable way to review important data structures, algorithms, and Software Desig
 * Trello
 
 ## Midpoint Milestone Goals (10/27/2016)
-1. Dynamo database schema will be complete and implemented in the AWS. Both the algorithms and data structure tables will be populated with 10 different algorithm and data structures.
+1. Dynamo database schema will be complete and implemented in the AWS. The algorithms, data structure, and software design patterns tables will be populated with 10 different pieces of information for each.
 2. User interface of the android application is complete.
   * User will be able to login into the application with either Google account or Facebook account
-  * User will be able to search for a specific data structure or algorithm via a search bar
-  * User will be able to view a description, runtime, image, pseudocode and an informational link for a video on the topic.
+  * User will be able to search for a specific data structure, algorithm, or software design patters via a search bar
+  * For algorithms, users will be able to view a description, runtime, image, pseudocode and an informational link for a video on the topic.
 
 **If running behind of schedule:**
 
