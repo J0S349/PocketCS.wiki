@@ -47,4 +47,4 @@ Portable way to review important data structures, algorithms, and Software Desig
 2. Implement community aspect feature where the user can add, edit, and remove algorithms and data structures while also ranking them with a like-dislike ranking system.
 
 Here is our System Diagram
-![System Diagram](https://drive.google.com/open?id=0B8sMiOfPv2WGVDBMRDQ0eDNYT0E)
+![System Diagram](https://drive.google.com/file/d/0B8sMiOfPv2WGVDBMRDQ0eDNYT0E/view?usp=sharing)
