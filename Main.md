@@ -32,7 +32,7 @@ Portable way to review important data structures, algorithms, and Software Desig
 * Trello
 * Jenkins 
 
-## Risk within our project
+## Risk
 1. Having a slow HTTPS request between the AWS Dynamo DB to the phone and running the process within the main thread
 2. Not being able to catch all the targeted audiences due to the limitations of the Facebook and Google Login. 
 3. Application might not be scalable to support more than 100 users at a time 
