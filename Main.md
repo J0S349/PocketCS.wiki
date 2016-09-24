@@ -32,6 +32,11 @@ Portable way to review important data structures, algorithms, and Software Desig
 * Trello
 * Jenkins 
 
+## Risk within our project
+1. Having a slow HTTPS request between the AWS Dynamo DB to the phone and running the process within the main thread
+2. Not being able to catch all the targeted audiences due to the limitations of the Facebook and Google Login. 
+3. Application might not be scalable to support more than 100 users at a time 
+
 ## Midpoint Milestone Goals (10/27/2016)
 1. Dynamo database schema will be complete and implemented in the AWS. The algorithms, data structure, and software design patterns tables will be populated with 10 different pieces of information for each.
 2. User interface of the android application is complete.
