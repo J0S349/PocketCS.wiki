@@ -1,4 +1,4 @@
-## Short Project Description
+## Project Description
 Portable way to review important data structures, algorithms, and Software Design Patters for Computer Science. Goal is to produce an easy to use yet scalable android application that would be available at the app store. 
 
 ## User Experience
