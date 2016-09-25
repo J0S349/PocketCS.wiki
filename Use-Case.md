@@ -1,4 +1,6 @@
 ## Requirements Table
+### **Stakeholders: ** Computer science students, developers, professors.
+### **Actors: ** Computer Science students
 Identifier | Priority | Requirements
 ------------ | ------------- | -------------
 REQ-1 | 5 | The system must allow the user to register and login. 
