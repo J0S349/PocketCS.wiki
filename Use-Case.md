@@ -1,4 +1,4 @@
-
+Use Case Table
 Actors | Actor's Goals | Use Case Name
 ------------ | ------------- | -------------
 User | Take DS, Alg,Software Design quiz | TakeQuiz (UC-1)
