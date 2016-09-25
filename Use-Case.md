@@ -1,3 +1,14 @@
+## Requirements Table
+Identifier | Priority | Requirements
+------------ | ------------- | -------------
+REQ-1 | 5 | The system must allow the user to register and login. 
+REQ-2 | 5 | The system should display to the user, who’s already logged in, the main data components such as an algorithm they had chosen to analyze.
+REQ-3 | 5 | The system should be deployed with pre-installed data structures, algorithms, software designs
+REQ-4 | 4 | The system should display a search bar in which the users can search for data structures, algorithms, or software designs, created by other users, or the predefined items. 
+REQ-5 | 2 | The application opens with a splash screen while loading data in the background.
+REQ-6 | 3 | The system should be able to allow users to take quizzes with regards to data structures, algorithms, software design patterns
+REQ-7 | 3 | The system should allow users to be able to access a community platform
+
 ## Use Case Table
 Actors | Actor's Goals | Use Case Name
 ------------ | ------------- | -------------
