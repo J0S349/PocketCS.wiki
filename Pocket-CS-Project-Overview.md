@@ -53,4 +53,4 @@ Portable way to review important data structures, algorithms, and Software Desig
 2. Implement community aspect feature where the user can add, edit, and remove algorithms and data structures while also ranking them with a like-dislike ranking system.
 
 Here is our System Diagram
-![System Diagram](https://github.com/J0S349/PocketCS/blob/master/Screen%20Shot%202016-09-12%20at%2010.16.45%20PM.png)
+![System Diagram](https://github.com/J0S349/PocketCS/blob/master/wikiResourcesFolder/SystemDiagram.png)
