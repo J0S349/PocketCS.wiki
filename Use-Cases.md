@@ -25,4 +25,4 @@ User | User deletes (DS, SDP, algo) from the app | RemoveItem(UC-8)
 User | Provides a ranking to item found within community | RankItem(UC-9)
 
 ## Use Case Diagram
-![Use Diagram ](https://github.com/J0S349/PocketCS/blob/master/UseCaseDiagramPocketCS.png)
+![Use Diagram ](https://github.com/J0S349/PocketCS/blob/master/wikiResourcesFolder/UseCaseDiagramPocketCS.png)
