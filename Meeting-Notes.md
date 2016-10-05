@@ -7,8 +7,8 @@
 * Gabriel - made logo (will continue to improve time to time)
 * stephen - made the splashscreen
 * pepe - create in virtual environment
-* - planning on running it on a virtualized environment
+       - planning on running it on a virtualized environment
 * joe - facebook login good to go
 * button works
 * sprint 2 - skeleton tests for integrations/unit tests
-* - finish AWS setup (including database)
+           - finish AWS setup (including database)
