@@ -12,3 +12,12 @@
 * button works
 * sprint 2 - skeleton tests for integrations/unit tests
            - finish AWS setup (including database)
+
+##Met on Saturday (10/8/16)
+Stephen has completed the SQlite class for the internal datatbase that will be used to store the 
+user's profile information and items such as data structures, algorithms and software design patterns.
+
+Gabriel working on improving the application logo by adding color and creating a transparent image of icon.
+Having issues setting up local dynamo database with Jose.
+
+Joseph has completed the functionality to retrieve the information from the user's profile such as the full name, id and profile image.
