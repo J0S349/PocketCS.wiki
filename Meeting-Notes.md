@@ -3,7 +3,7 @@
 * Everyone should remember to keep Pivotal Tracker up-to-date with what they are doing
 * Look into implementing Jenkins in AWS as well as setting up an API to manage the request from user to AWS DB
 
-## Met on Sun (9/2/2016)
+## Met on Sun (10/2/2016)
 * Gabriel - made logo (will continue to improve time to time)
 * stephen - made the splashscreen
 * pepe - create in virtual environment
@@ -14,10 +14,17 @@
            - finish AWS setup (including database)
 
 ##Met on Saturday (10/8/16)
-Stephen has completed the SQlite class for the internal datatbase that will be used to store the 
+Stephen has completed the SQlite classes for the internal database that will be used to store the 
 user's profile information and items such as data structures, algorithms and software design patterns.
 
 Gabriel working on improving the application logo by adding color and creating a transparent image of icon.
 Having issues setting up local dynamo database with Jose.
 
 Joseph has completed the functionality to retrieve the information from the user's profile such as the full name, id and profile image.
+
+##Met on Saturday (10/15/16)
+Joseph has completed the Navigation drawer and the buttons for the dashboard. Removed the title bar form the splash screen and reconfigured the settings to navigate to settings screen.
+
+Jose set up the database, and is currently working on the REST endpoints and the unit tests for accessing the database correctly. 
+
+Gabriel made the database schema in Dynamo DB and placed at least one entry for each category. Also improved the PocketCS logo design for both the splash screen and app icon.
