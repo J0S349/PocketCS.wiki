@@ -48,13 +48,12 @@ Went Well
 - when we worked together as a team on certain things, we accomplished a lot within a well mannered time. (1 votes) 
 
 ##Met on Wednesday (10/19/16)
-Jose and Gabriel are working on transferring from local dynamo database to AWS Dynamo DB
-Both team members are also looking at ways to implement the REST Api.
+Jose and Gabriel are working on transferring from local dynamo database to AWS Dynamo DB and are also looking at ways to implement the REST Api.
 Lastly, they are researching how to write and test Integration tests for the database.
 
-Specifically, Gabe finished adding the catefory table to the database.
+Specifically, Gabe finished adding the categories table to the AWS database.
 
-Steve has pushed the SQlite classes he created to Github along with writing up a unit test using mockito.
+Steve has pushed the SQlite classes he created to Github along with writing up a unit test using Mockito.
 
 Joseph has changed the default colors of the application along with created the "Settings" screen.
 In addition to this, he has fixed the bug of not getting transfered to the "Dashboard" screen even if the user was logged in
