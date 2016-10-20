@@ -29,7 +29,24 @@ Jose set up the database, and is currently working on the REST endpoints and the
 
 Gabriel made the database schema in Dynamo DB and placed at least one entry for each category. Also improved the PocketCS logo design for both the splash screen and app icon.
 
-##Met on Saturday (10/19/16)
+##Met on Tuesday (10/18/16)
+###This is our board that we made on Fun Retro
+To improve
+- Need to use pivotal tracker more frequently such as updating and removing the tasks. (2 votes) 
+- Be able to evenly distribute the work amongst team members working on specific part of the application (1 votes) 
+- More time to meet up and work together on weekly goals. (1 votes) 
+- More communication between members within FB to know what each member is up too and or if they are running into problems. (1 votes) 
+
+Action items
+- If one task is taking too long a group member can assist the other by researching or working alongside with them. (1 votes) 
+- Research more on the backend side for AWS. as well as creating more time by destroying our other classes. (1 votes) 
+- After each meeting, update the pivotal tracker along with after each class meeting catch up on how our sprint is doing. (1 votes) 
+
+Went Well
+- We had gotten far when it comes to the android side of the project when it comes to setting up Facebook Login and Database on phone. (3 votes) 
+- The result of each meeting is always productive. (2 votes) 
+- when we worked together as a team on certain things, we accomplished a lot within a well mannered time. (1 votes) 
+##Met on Wednesday (10/19/16)
 Jose and Gabriel are working on transferring from local dynamo database to AWS Dynamo DB
 Both team members are also looking at ways to implement the REST Api.
 Lastly, they are researching how to write and test Integration tests for the database.
