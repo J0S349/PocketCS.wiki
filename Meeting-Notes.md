@@ -28,3 +28,15 @@ Joseph has completed the Navigation drawer and the buttons for the dashboard. Re
 Jose set up the database, and is currently working on the REST endpoints and the unit tests for accessing the database correctly. 
 
 Gabriel made the database schema in Dynamo DB and placed at least one entry for each category. Also improved the PocketCS logo design for both the splash screen and app icon.
+
+##Met on Saturday (10/19/16)
+Jose and Gabriel are working on transferring from local dynamo database to AWS Dynamo DB
+Both team members are also looking at ways to implement the REST Api.
+Lastly, they are researching how to write and test Integration tests for the database.
+
+Specifically, Gabe finished adding the catefory table to the database.
+
+Steve has pushed the SQlite classes he created to Github along with writing up a unit test using mockito.
+
+Joseph has changed the default colors of the application along with created the "Settings" screen.
+In addition to this, he has fixed the bug of not getting transfered to the "Dashboard" screen even if the user was logged in
