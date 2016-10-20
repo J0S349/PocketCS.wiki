@@ -46,6 +46,7 @@ Went Well
 - We had gotten far when it comes to the android side of the project when it comes to setting up Facebook Login and Database on phone. (3 votes) 
 - The result of each meeting is always productive. (2 votes) 
 - when we worked together as a team on certain things, we accomplished a lot within a well mannered time. (1 votes) 
+
 ##Met on Wednesday (10/19/16)
 Jose and Gabriel are working on transferring from local dynamo database to AWS Dynamo DB
 Both team members are also looking at ways to implement the REST Api.
