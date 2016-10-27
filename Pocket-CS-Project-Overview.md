@@ -45,9 +45,11 @@ Portable way to review important data structures, algorithms, and Software Desig
 **If running behind of schedule:** 
   * We will not be implementing the Google Login.
   * We will not implement the search bar within the app. 
+
 **If running ahead of schedule:**
   * Start creating the tables in both Dynamo DB and internal phone DB needed to store information about Quizzes.
   * Draw out the wireframes for how the screens will look on the phone as well as with user interactions.
+
 ## Final Goals (12/01/2016)
 1. Incorporate quizzes to test knowledge of data structures and algorithms. Each quiz will be respective to each topic.
 2. Implement community aspect feature where the user can add, edit, and remove algorithms and data structures while also ranking them with a like-dislike ranking system.
