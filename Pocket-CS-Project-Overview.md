@@ -26,9 +26,9 @@ Portable way to review important data structures, algorithms, and Software Desig
 * Google and Facebook API
   * Both APIs will be utilized to authenticate user login.
 * JUnit testing
-* Phabricator
-* Trello
-* Jenkins 
+* Phabricator (Code Review)
+* Pivotal Tracker
+* CircleCi (Continuous Integration)
 
 ## Risk
 1. Having a slow HTTPS request between the AWS Dynamo DB to the phone and running the process within the main thread
