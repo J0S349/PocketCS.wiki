@@ -56,4 +56,12 @@ Specifically, Gabe finished adding the categories table to the AWS database.
 Steve has pushed the SQlite classes he created to Github along with writing up a unit test using Mockito.
 
 Joseph has changed the default colors of the application along with created the "Settings" screen.
-In addition to this, he has fixed the bug of not getting transfered to the "Dashboard" screen even if the user was logged in
+In addition to this, he has fixed the bug of not getting transferred to the "Dashboard" screen even if the user was logged in
+
+##Met on Saturday (10/29/16)
+
+- Gabriel & Pepe finally connected to AWS and were able to successfully get the access and secret keys to contact to circleci with AWS. 
+
+- Stephen created dropboxes for items in the Algorithm, Data Structures, and Software Design Patterns. 
+
+- Joseph 
