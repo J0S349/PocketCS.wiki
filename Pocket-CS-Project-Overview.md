@@ -56,3 +56,7 @@ Portable way to review important data structures, algorithms, and Software Desig
 
 Here is our System Diagram
 ![System Diagram](https://github.com/J0S349/PocketCS/blob/master/wikiResourcesFolder/SystemDiagram.png)
+
+## LINK TO PIVOTATRACKER
+
+https://www.pivotaltracker.com/n/projects/1864279
