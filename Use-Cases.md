@@ -113,8 +113,12 @@ Customer submits empty prompt <br>
 ***
 MIDPOINT MILESTONE GOALS MET:
 Dynamo database schema will be complete and implemented in the AWS: 100%
+
 Item tables will be populated with 10 different pieces of information for each: 100%
+
 User will be able to login and out of the app through google or facebook: 100%
-User will be able to search for a specific data structure, algorithm, or software design pattern via a search bar: 0%
+
+tern via a search bar: 0%
+
 For algorithms, users will be able to view a description, runtime, image, pseudocode and an informational link to a video about the topic: 50% 
 
