@@ -73,3 +73,40 @@ What could go wrong? List the exceptions to the routine and describe how they ar
 
 **Analyst:  Gabriel Zapata** 
 ***
+
+
+
+***
+### Use Case UC-#6:    AddItem
+**Related Requirement:** REQ-1, REQ-3, REQ-4, and REQ-5
+
+
+**Initiating Actor:** Customer
+
+
+**Actor’s Goal:** To add a new algorithm or data structure to the local database.
+
+
+**Participating Actors:** System Database
+
+
+**Preconditions:** The Customer is logged in and selects from the main menu a category such as Algorithms or Data Structures and sees a list of the content pertaining to the category displayed. The button to add new content in that category is also displayed.
+
+
+**Postconditions:** Once the button to add new content is pressed, prompts for user input shall be displayed, such as asking for the name of the algorithm, the description, the runtime, and the pseudocode. Once submitted, the new content is added to the list and the database. The Customer would see the list with the added content.
+
+
+**Flow of Events for Main Success Scenario:**
+--> 1. The Customer presses the AddItem button 
+<-- 2. Prompts are displayed by the System asking for the name of content, description, Runtime, and Pseudocode. 
+--> 3. The Customer enters the new content in the text fields and submits.
+←  4. The System stores the new data in the System Database and in the list of contents.
+
+
+**Flow of Events for Extensions (Alternate Scenarios):**
+Customer submits empty prompt
+      <--  a. System catches error and prompts the Customer in red to fill in the empty fields or exit
+      -->  b. The Customer fills each text field and submits or exits the prompt.
+**Analyst: Stephen Negron**
+***
+
