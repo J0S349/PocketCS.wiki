@@ -98,17 +98,17 @@ The Customer is logged in and selects from the main menu a category such as Algo
 Once the button to add new content is pressed, prompts for user input shall be displayed, such as asking for the name of the algorithm, the description, the runtime, and the pseudocode. Once submitted, the new content is added to the list and the database. The Customer would see the list with the added content.
 
 
-**Flow of Events for Main Success Scenario:**
---> 1. The Customer presses the AddItem button 
-<-- 2. Prompts are displayed by the System asking for the name of content, description, Runtime, and Pseudocode. 
---> 3. The Customer enters the new content in the text fields and submits.
-←  4. The System stores the new data in the System Database and in the list of contents.
+**Flow of Events for Main Success Scenario:** <br>
+--> 1. The Customer presses the AddItem button <br>
+<-- 2. Prompts are displayed by the System asking for the name of content, description, Runtime, and Pseudocode.<br> 
+--> 3. The Customer enters the new content in the text fields and submits.<br>
+←  4. The System stores the new data in the System Database and in the list of contents.<br>
 
 
 **Flow of Events for Extensions (Alternate Scenarios):** <br>
-Customer submits empty prompt
-      <--  a. System catches error and prompts the Customer in red to fill in the empty fields or exit
-      -->  b. The Customer fills each text field and submits or exits the prompt.
+Customer submits empty prompt <br>
+      <--  a. System catches error and prompts the Customer in red to fill in the empty fields or exit<br>
+      -->  b. The Customer fills each text field and submits or exits the prompt.<br>
 **Analyst: Stephen Negron**
 ***
 
