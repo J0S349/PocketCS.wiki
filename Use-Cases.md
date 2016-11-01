@@ -112,6 +112,7 @@ Customer submits empty prompt <br>
 **Analyst: Stephen Negron**
 ***
 MIDPOINT MILESTONE GOALS MET:
+
 Dynamo database schema will be complete and implemented in the AWS: 100%
 
 Item tables will be populated with 10 different pieces of information for each: 100%
