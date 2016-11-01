@@ -27,54 +27,40 @@ User | Provides a ranking to item found within community | RankItem(UC-9)
 ## Use Case Diagram
 ![Use Diagram ](https://github.com/J0S349/PocketCS/blob/master/wikiResourcesFolder/UseCaseDiagramPocketCS.png)
 
-3) Use Case
-//Item: data structure, software design, and/or algorithm 
 ***
-### ViewItems UC-#5:  Once taken to a specific items’ screen, clicks on search bar to search for a specific item.
+### ViewItems UC-#5:  Once taken to a specific items’ screen, clicks on search bar to search for a specific item. <br>
 **Related Requirement:** List of the requirements that are addressed by this use case
-Must be a valid user (logged into app)
-Must know what kind of specific item they want to search for in the database.
+- Must be a valid user (logged into app) <br>
+- Must know what kind of specific item they want to search for in the database. <br>
 
-
-**Initiating Actor:** User
-
+**Initiating Actor:** User <br>
 
 **Actor’s Goal:**
- User wants to search for a specific item in the database that others have created through the community part of it.  
-
+User wants to search for a specific item in the database that others have created through the community part of it. <br>  
 
 **Participating Actors:** Actors that will help achieve the goal or need to know about the outcome
-System
-user
-
+System, User <br>
 
 **Preconditions:** What is assumed about the state of the system before the interaction starts
-A user has logged in
-Has clicked on the search bar and selected which type of item(data structure, software design, or algorithm) they want to search for in the database.
+- A user has logged in <br>
+- Has clicked on the search bar and selected which type of item(data structure, software design, or algorithm) they want to search for in the database. <br>
 
-
-**Postconditions:** What are the results after the goal is achieved or abandoned; i.e., what must be true about the system at the time the execution of this use case is completed
-Queries the database in such a way it brings back all specific items the user has entered into the search bar and displays the item so that the user can click on them individually. 
-
+**Postconditions:** What are the results after the goal is achieved or abandoned; i.e., what must be true about - - The system at the time the execution of this use case is completed <br>
+- Queries the database in such a way it brings back all specific items the user has entered into the search bar and displays the item so that the user can click on them individually. <br>
 
 **Flow of Events for Main Success Scenario:** <br>
-→ 1. User types into search bar what specific item they would like to search for in the database after selecting which type of item they want via drop-down panel. After that they click enter.
+→ 1. User types into search bar what specific item they would like to search for in the database after selecting which type of item they want via drop-down panel. After that they click enter.<br>
 
+← 2. The system enters the query into the database and retrieves the appropriate item according to the query’s input. <br>
 
-← 2. The system enters the query into the database and retrieves the appropriate item according to the query’s input. 
-← 3. The system then displays the name, as a clickable button of all relevant items in association to the query. 
-
+← 3. The system then displays the name, as a clickable button of all relevant items in association to the query. <br> 
 
 **Flow of Events for Extensions (Alternate Scenarios):** <br>
 What could go wrong? List the exceptions to the routine and describe how they are handled <br>
-→  1a. User enters a specific item that does not exist in the database. 
-←  2a. Displays that the requested data is unavailable. 
-
+→  1a. User enters a specific item that does not exist in the database. <br>
+←  2a. Displays that the requested data is unavailable. <br>
 
 **Analyst:  Gabriel Zapata** 
-***
-
-
 
 ***
 ### Use Case UC-#6:    AddItem
@@ -99,17 +85,84 @@ Once the button to add new content is pressed, prompts for user input shall be d
 
 
 **Flow of Events for Main Success Scenario:** <br>
---> 1. The Customer presses the AddItem button <br>
-<-- 2. Prompts are displayed by the System asking for the name of content, description, Runtime, and Pseudocode.<br> 
---> 3. The Customer enters the new content in the text fields and submits.<br>
+→ 1. The Customer presses the AddItem button <br>
+← 2. Prompts are displayed by the System asking for the name of content, description, Runtime, and Pseudocode.<br> 
+→ 3. The Customer enters the new content in the text fields and submits.<br>
 ←  4. The System stores the new data in the System Database and in the list of contents.<br>
 
-
 **Flow of Events for Extensions (Alternate Scenarios):** <br>
-Customer submits empty prompt <br>
-      <--  a. System catches error and prompts the Customer in red to fill in the empty fields or exit<br>
-      -->  b. The Customer fills each text field and submits or exits the prompt.<br>
+***Customer submits empty prompt*** <br>
+← a. System catches error and prompts the Customer in red to fill in the empty fields or exit<br>
+→ b. The Customer fills each text field and submits or exits the prompt.
+<br>
 **Analyst: Stephen Negron**
+
+
+***
+### Use case UC­3 : ViewItems
+**Related Requirements:** REQ1 and REQ3 <br>
+
+**Initiating Actor:** User <br>
+
+**Actor’s Goal:** To view the information of data structure, algorithm or software design pattern <br>
+
+**Participating Actors:** None <br>
+
+**Preconditions:** The user is logged into the application. <br>
+
+**Postconditions:** Selected item is presented to the user. <br>
+
+**Flow of Events for Main Success Scenario:** <br>
+→ 1. The user selects the appropriate item category. (Data structure, algorithm, software design pattern). <br>
+← 2. System will present the user with several categories depending of the selection of the item <br>
+→ 3. User will select a category <br>
+← 4. System will present a user with a drop down menu. <br>
+→ 5. User selects item <br>
+← 6. System presents information on the item. <br>
+
+**Alternate Flow of events:** <br>
+***2a. User selects wrong item category*** <br>
+← 1. System presents the user “back arrow” button to return to the home menu
+***4a. User selects wrong item from drop down menu*** <br>
+← 1. System will present a “back arrow” button to return to the previous screen. <br>
+**Analyst: Joseph Molina**
+
+<br>
+***
+***Use Case UC­1: Take Quiz*** <br>
+
+**Related Requirements:** NONE <br>
+
+**Initial Actor:** ​User <br>
+
+**Participating Actors:** ​NONE <br>
+
+**Preconditions:** ​User is logged into the application. <br>
+
+**Postconditions:** ​User has taken the Quiz <br>
+
+**Flow of Events for Main Success Scenario:** <br>
+→ The user select a button on the top left side of the screen that will reveal a hidden menu
+bar <br>
+→ The User then selects the option labeled ‘Quizzes’ <br>
+← The System recognizes the option selected and send User to appropriate screen <br>
+→ The User is going to select the ‘type’ of Quiz they would like to take. In this case they want
+to test their knowledge of Data Structures <br>
+← The System recognizes the option and takes them to another screen where they will be
+given the option to start the quiz <br>
+→ User presses button to start the quiz <br>
+← System starts the quiz <br>
+<br>
+**Alternative Flow of Events:** <br>
+***2a. User selects wrong ‘type’ of quiz to take*** <br>
+­← System has a “back arrow” button to return to home menu <br>
+→­ User selects the appropriate option <br>
+<br>
+***3a. User wants to quite the quiz*** <br>
+­→ User has the option to quite the quiz.<br>
+
+**Analyst: Jose Sanchez-Garcia**
+
 ***
 MIDPOINT MILESTONE GOALS MET:
 
