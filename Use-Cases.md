@@ -90,10 +90,12 @@ What could go wrong? List the exceptions to the routine and describe how they ar
 **Participating Actors:** System Database
 
 
-**Preconditions:** The Customer is logged in and selects from the main menu a category such as Algorithms or Data Structures and sees a list of the content pertaining to the category displayed. The button to add new content in that category is also displayed.
+**Preconditions:** 
+The Customer is logged in and selects from the main menu a category such as Algorithms or Data Structures and sees a list of the content pertaining to the category displayed. The button to add new content in that category is also displayed.
 
 
-**Postconditions:** Once the button to add new content is pressed, prompts for user input shall be displayed, such as asking for the name of the algorithm, the description, the runtime, and the pseudocode. Once submitted, the new content is added to the list and the database. The Customer would see the list with the added content.
+**Postconditions:** 
+Once the button to add new content is pressed, prompts for user input shall be displayed, such as asking for the name of the algorithm, the description, the runtime, and the pseudocode. Once submitted, the new content is added to the list and the database. The Customer would see the list with the added content.
 
 
 **Flow of Events for Main Success Scenario:**
@@ -103,7 +105,7 @@ What could go wrong? List the exceptions to the routine and describe how they ar
 ←  4. The System stores the new data in the System Database and in the list of contents.
 
 
-**Flow of Events for Extensions (Alternate Scenarios):**
+**Flow of Events for Extensions (Alternate Scenarios):** <br>
 Customer submits empty prompt
       <--  a. System catches error and prompts the Customer in red to fill in the empty fields or exit
       -->  b. The Customer fills each text field and submits or exits the prompt.
