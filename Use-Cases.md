@@ -26,3 +26,50 @@ User | Provides a ranking to item found within community | RankItem(UC-9)
 
 ## Use Case Diagram
 ![Use Diagram ](https://github.com/J0S349/PocketCS/blob/master/wikiResourcesFolder/UseCaseDiagramPocketCS.png)
+
+3) Use Case
+//Item: data structure, software design, and/or algorithm 
+***
+### ViewItems UC-#5:  Once taken to a specific items’ screen, clicks on search bar to search for a specific item.
+**Related Requirement:** List of the requirements that are addressed by this use case
+Must be a valid user (logged into app)
+Must know what kind of specific item they want to search for in the database.
+
+
+**Initiating Actor:** User
+
+
+**Actor’s Goal:**
+ User wants to search for a specific item in the database that others have created through the community part of it.  
+
+
+**Participating Actors:** Actors that will help achieve the goal or need to know about the outcome
+System
+user
+
+
+**Preconditions:** What is assumed about the state of the system before the interaction starts
+A user has logged in
+Has clicked on the search bar and selected which type of item(data structure, software design, or algorithm) they want to search for in the database.
+
+
+**Postconditions:** What are the results after the goal is achieved or abandoned; i.e., what must be true about the system at the time the execution of this use case is completed
+Queries the database in such a way it brings back all specific items the user has entered into the search bar and displays the item so that the user can click on them individually. 
+
+
+**Flow of Events for Main Success Scenario:** <br>
+→ 1. User types into search bar what specific item they would like to search for in the database after selecting which type of item they want via drop-down panel. After that they click enter.
+
+
+← 2. The system enters the query into the database and retrieves the appropriate item according to the query’s input. 
+← 3. The system then displays the name, as a clickable button of all relevant items in association to the query. 
+
+
+**Flow of Events for Extensions (Alternate Scenarios):** <br>
+What could go wrong? List the exceptions to the routine and describe how they are handled <br>
+→  1a. User enters a specific item that does not exist in the database. 
+←  2a. Displays that the requested data is unavailable. 
+
+
+**Analyst:  Gabriel Zapata** 
+***
