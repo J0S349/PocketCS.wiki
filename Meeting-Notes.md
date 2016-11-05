@@ -64,4 +64,4 @@ In addition to this, he has fixed the bug of not getting transferred to the "Das
 
 - Stephen created dropboxes for items in the Algorithm, Data Structures, and Software Design Patterns. 
 
-- Joseph 
+- Joseph added tests to the frontend.
