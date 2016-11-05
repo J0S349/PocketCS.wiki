@@ -60,8 +60,15 @@ In addition to this, he has fixed the bug of not getting transferred to the "Das
 
 ##Met on Saturday (10/29/16)
 
-- Gabriel & Pepe finally connected to AWS and were able to successfully get the access and secret keys to contact to circleci with AWS. 
+- Gabriel & Jose finally connected to AWS and were able to successfully get the access and secret keys to contact to circleci with AWS. 
 
 - Stephen created dropboxes for items in the Algorithm, Data Structures, and Software Design Patterns. 
 
 - Joseph added tests to the frontend.
+
+##Met on Saturday(11/5/16)
+-Gabriel finished setting up all the able classes for all categories.
+ Finishing up integrations tests.
+-Jose is nearly done setting up rest endpoints.
+-Steve wrote unit tests but having trouble seeing the test pass on CircleCi.
+-Joseph working on writing integration tests for the Facebook SDK and writing additional tests using mockito.
