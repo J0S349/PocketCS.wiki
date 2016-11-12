@@ -67,13 +67,14 @@ In addition to this, he has fixed the bug of not getting transferred to the "Das
 - Joseph added tests to the frontend.
 
 ##Met on Saturday(11/5/16)
-*-Gabriel finished setting up all the able classes for all categories.
+* Gabriel finished setting up all the able classes for all categories.
  Finishing up integrations tests.
-*-Jose is nearly done setting up rest endpoints.
-*-Steve wrote unit tests but having trouble seeing the test pass on CircleCi.
-*-Joseph working on writing integration tests for the Facebook SDK and writing additional tests using mockito.
+* Jose is nearly done setting up rest endpoints.
+* Steve wrote unit tests but having trouble seeing the test pass on CircleCi.
+* Joseph working on writing integration tests for the Facebook SDK and writing additional tests using mockito.
 
 ##Met on Saturday(11/11/16)
-*-Gabe finished writing integration tests for the category classes and main classes for AWS tables. 
-*-Pepe finished up some rest endpoints and now working on finishing deploying the rest endpoints to the beanstalk instance. 
-*-Joe and Stephen wrote IT for FB API. now trying to add, delete, update with the endpoints. Need to also use actual data and not test/mock data.
+* Gabe finished writing integration tests for the category classes and main classes for AWS tables. 
+* Pepe finished up some rest endpoints and now working on finishing deploying the rest endpoints to the beanstalk instance. 
+* Joe and Stephen wrote IT for FB API. now trying to add, delete, update with the endpoints. Need to also use actual data and not test/mock data.
+* Stephen got the scroll view to work and added the 'add' and 'edit' buttons on the category screen. Next he will implement the actual 'data' screen so that the data is displayed and connected to the actual DB(AWS).
