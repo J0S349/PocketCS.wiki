@@ -72,3 +72,8 @@ In addition to this, he has fixed the bug of not getting transferred to the "Das
 -Jose is nearly done setting up rest endpoints.
 -Steve wrote unit tests but having trouble seeing the test pass on CircleCi.
 -Joseph working on writing integration tests for the Facebook SDK and writing additional tests using mockito.
+
+##Met on Saturday(11/11/16)
+-Gabe finished writing integration tests for the category classes and main classes for AWS tables. 
+-Pepe finished up some rest endpoints and now working on finishing deploying the rest endpoints to the beanstalk instance. 
+-Joe and Stephen wrote IT for FB API. now trying to add, delete, update with the endpoints. Need to also use actual data and not test/mock data.
