@@ -78,3 +78,9 @@ In addition to this, he has fixed the bug of not getting transferred to the "Das
 * Pepe finished up some rest endpoints and now working on finishing deploying the rest endpoints to the beanstalk instance. 
 * Joe and Stephen wrote IT for FB API. now trying to add, delete, update with the endpoints. Need to also use actual data and not test/mock data.
 * Stephen got the scroll view to work and added the 'add' and 'edit' buttons on the category screen. Next he will implement the actual 'data' screen so that the data is displayed and connected to the actual DB(AWS).
+
+##Met on Monday(11/21/16)
+* Gabe updated user schema and User java class.
+* Joseph worked on displaying Facebook photo on navigation drawer with little success, currently working on quizzes.
+* Stephen worked on making Category Data screen look user friendly, continuing to work on making helpful links linkable dynamically.
+* Jose fixed error of finding REST endpoints, continues to work on other errors on backend. 
