@@ -20,3 +20,7 @@ PocketCS is an android developed app in which the main goal is to aid students (
 
 ## Link to Pivotal Tracker
 [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1864279)
+
+## integrationTests
+  * src/test/java/backend/integrationTest
+
