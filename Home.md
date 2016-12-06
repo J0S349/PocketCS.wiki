@@ -13,3 +13,8 @@ PocketCS is an android developed app (in-progress) in which the main goal is to 
   * http://csumbse.net/R30:bee97f6f930f71ac173b4cf0f6338ada20b8cfcb
   * http://csumbse.net/R30:3fa49948ad151d5d52be8c4ea1855828147d7d7d
   * http://csumbse.net/R15:053066c14d5360908c595d42f89862de3252d361
+
+## Links to CircleCi Build Pipelines
+[PocketCS](https://circleci.com/gh/J0S349/PocketCS)
+[PocketCS-backend](https://circleci.com/gh/J0S349/PocketCS-backend)
+
