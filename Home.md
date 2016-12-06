@@ -9,7 +9,7 @@ PocketCS is an android developed app (in-progress) in which the main goal is to 
 * Jose Sanchez-Garcia
   * [http://csumbse.net/D645](http://csumbse.net/D645)
   * [http://csumbse.net/D645](http://csumbse.net/D645)
-*Gabriel Zapata:
+* Gabriel Zapata:
   *http://csumbse.net/R30:bee97f6f930f71ac173b4cf0f6338ada20b8cfcb
   *http://csumbse.net/R30:3fa49948ad151d5d52be8c4ea1855828147d7d7d
   *http://csumbse.net/R15:053066c14d5360908c595d42f89862de3252d361
