@@ -52,7 +52,7 @@ Portable way to review important data structures, algorithms, and Software Desig
 
 ## Final Goals (12/01/2016)
 1. Incorporate quizzes to test knowledge of data structures and algorithms. Each quiz will be respective to each topic.
-2. Implement community aspect feature where the user can add, edit, and remove algorithms and data structures while also ranking them with a like-dislike ranking system.
+2. Implement feature where the user can add, edit, and remove algorithms and data structures. 
 
 Here is our System Diagram
 ![System Diagram](https://github.com/J0S349/PocketCS/blob/master/wikiResourcesFolder/SystemDiagram.png)
