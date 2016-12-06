@@ -12,6 +12,4 @@
 * Draw out the wireframes for how the screens will look on the phone as well as with user interactions. 100%
 
 * Incorporate quizzes to test knowledge of data structures and algorithms. Each quiz will be respective to each topic. 100%
-
-## Future Goals: 
-* Implement community aspect feature where the user can add, edit, and remove algorithms and data structures while also ranking them with a like-dislike ranking system.
+* Implement feature where the user can add, edit, and remove algorithms and data structures. 75%
